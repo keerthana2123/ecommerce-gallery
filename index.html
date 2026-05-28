@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>ShopVibe</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<nav>
+
+<h1>ShopVibe</h1>
+
+<div>
+
+<button onclick="darkMode()">
+
+🌙
+
+</button>
+
+<a href="cart.html">
+
+🛒 Cart
+
+</a>
+
+</div>
+
+</nav>
+
+
+
+<div class="search-box">
+
+<input
+type="text"
+id="searchInput"
+placeholder="Search products..."
+>
+
+</div>
+
+
+
+<div class="categories">
+
+<button onclick="filterCategory('all')">
+All
+</button>
+
+<button onclick="filterCategory('electronics')">
+Electronics
+</button>
+
+<button onclick="filterCategory('food')">
+Food
+</button>
+
+<button onclick="filterCategory('fashion')">
+Fashion
+</button>
+
+</div>
+
+
+
+<h2 id="notFound">
+
+No Products Found 😢
+
+</h2>
+
+
+
+<div class="products">
+
+
+
+<div class="card"
+data-category="fashion">
+
+<img src="https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg">
+
+<h2>Running Shoes</h2>
+
+<h3>⭐⭐⭐⭐☆</h3>
+
+<p>₹2999</p>
+
+<button onclick="addToCart(
+'Running Shoes',
+2999,
+'https://images.pexels.com/photos/2529148/pexels-photo-2529148.jpeg'
+)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+
+
+<div class="card"
+data-category="electronics">
+
+<img src="https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg">
+
+<h2>Smart Watch</h2>
+
+<h3>⭐⭐⭐⭐⭐</h3>
+
+<p>₹1999</p>
+
+<button onclick="addToCart(
+'Smart Watch',
+1999,
+'https://images.pexels.com/photos/437037/pexels-photo-437037.jpeg'
+)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+
+
+<div class="card"
+data-category="electronics">
+
+<img src="https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg">
+
+<h2>iPhone</h2>
+
+<h3>⭐⭐⭐⭐⭐</h3>
+
+<p>₹69999</p>
+
+<button onclick="addToCart(
+'iPhone',
+69999,
+'https://images.pexels.com/photos/699122/pexels-photo-699122.jpeg'
+)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+
+
+<div class="card"
+data-category="food">
+
+<img src="https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg">
+
+<h2>Pizza</h2>
+
+<h3>⭐⭐⭐⭐☆</h3>
+
+<p>₹499</p>
+
+<button onclick="addToCart(
+'Pizza',
+499,
+'https://images.pexels.com/photos/825661/pexels-photo-825661.jpeg'
+)">
+
+Add To Cart
+
+</button>
+
+</div>
+
+
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

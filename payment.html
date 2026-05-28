@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Payment</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<div class="login-container">
+
+<form class="login-form"
+onsubmit="paymentSuccess(event)">
+
+<h1>Payment</h1>
+
+<input type="text"
+placeholder="Card Number"
+required>
+
+<input type="text"
+placeholder="Card Holder Name"
+required>
+
+<input type="text"
+placeholder="CVV"
+required>
+
+<button type="submit">
+
+Pay Now
+
+</button>
+
+</form>
+
+</div>
+
+<script>
+
+function paymentSuccess(event){
+
+event.preventDefault();
+
+window.location.href=
+"success.html";
+
+}
+
+</script>
+
+</body>
+</html>
